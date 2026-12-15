@@ -1,0 +1,11 @@
+/target/
+/dist/
+*.bak
+*.pdb
+*.d
+*.secret
+keygen*
+/src/bin/
+output_log.csv
+input.csv
+Cargo.toml.reference
